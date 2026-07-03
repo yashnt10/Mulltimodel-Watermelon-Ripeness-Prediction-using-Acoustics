@@ -1,0 +1,101 @@
+# =========================================================================
+# WATERMELON RIPENESS PREDICTION SYSTEM - GITIGNORE
+# =========================================================================
+
+# --- DATASETS ---
+# Exclude the large sensor recording datasets and Roboflow computer vision files
+dataset/
+image_dataset/
+
+# --- GENERIC MEDIA & GENERATED OUTPUTS ---
+# Exclude raw audio recordings and generated plots/figures in the project root
+*.wav
+*.mp3
+*.aac
+*.aac.wav
+*.mp4
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# Keep files inside subfolders if they are part of source code assets,
+# but ignore all root-level images/visuals that are outputs, test cases, or temp reports:
+/CUNRIPEOUT.jpeg
+/RIPEOUT.jpeg
+/UNRIPEOUT.jpeg
+/tt.jpeg
+/unripe.jpeg
+/unripe2.jpeg
+/unripe22.jpeg
+/unripe3.jpeg
+/img_green_05.jpg.jpeg
+/img_ripe_22.jpg.jpeg
+/Figure_1.png
+/Fig1_Clustering_Results.png
+/Fig2_Architecture_Diagram.png
+/Fig2_Visual_Analysis.png
+/Fig3_Audio_Analysis.png
+/Fig3_Audio_Signal_Analysis.png
+/Fig4a_Visual_Ripe.png
+/Fig4b_Visual_Unripe.png
+/Fig6_Accuracy_Comparison.png
+
+# --- MICROSOFT OFFICE DOCUMENTS & PRESENTATIONS ---
+# Exclude school/university project reports, review documents, and PPT presentations
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.pdf
+
+# Exclude temporary MS Office owner/lock files
+~$*
+
+# --- PYTHON VIRTUAL ENVIRONMENTS & BUILD CACHES ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+.venv/
+venv/
+ENV/
+env/
+bin/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# --- STREAMLIT & PLOTLY CACHES ---
+.streamlit/config.toml
+.streamlit/secrets.toml
+
+# --- SYSTEM & OS FILES ---
+[Dd]esktop.ini
+Thumbs.db
+ehthumbs.db
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# --- MISC / SCRATCH FILES ---
+python make_ppt.py
+*.log
